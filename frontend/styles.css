@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #07152f, #102d59, #174b85);
+  padding: 20px;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* Login Card */
+.credentials {
+  background: rgba(255, 255, 255, 0.97);
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Heading */
+.heading {
+  font-size: 30px;
+  font-weight: 700;
+  color: #102d59;
+  margin-bottom: 35px;
+  letter-spacing: -0.8px;
+}
+
+/* Input Containers */
+.input {
+  margin-bottom: 22px;
+}
+
+/* Input Fields */
+.input input {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1.5px solid #dce3ed;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #102d59;
+  background-color: #f8faff;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Input Placeholder */
+.input input::placeholder {
+  color: #8995a8;
+}
+
+/* Input Focus Effect */
+.input input:focus {
+  border-color: #2864c5;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(40, 100, 197, 0.12);
+}
+
+/* Button Container */
+.btn-container {
+  margin-top: 30px;
+}
+
+/* Login Button */
+#login-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #174b9b, #2878db);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(23, 75, 155, 0.25);
+}
+
+/* Button Hover Effect */
+#login-btn:hover {
+  background: linear-gradient(135deg, #103d83, #1d63bb);
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px rgba(23, 75, 155, 0.35);
+}
+
+/* Button Click Effect */
+#login-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .credentials {
+    padding: 40px 25px;
+  }
+
+  .heading {
+    font-size: 25px;
+  }
+}
